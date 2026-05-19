@@ -18,9 +18,9 @@
   },
   "homepage": "https://github.com/ArthurNRL/grapql-try-out#readme",
   "dependencies": {
-    "apollo-server": "^3.3.0",
+    "apollo-server": "^3.13.0",
     "graphql": "^15.6.1",
-    "mysql2": "^2.3.0",
-    "sequelize": "^6.6.5"
+    "mysql2": "^3.9.8",
+    "sequelize": "^6.37.8"
   }
 }
